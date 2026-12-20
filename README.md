@@ -18,3 +18,11 @@ I am Sathvikkumar Shanigarapu, a Computer Science student interested in Full Sta
 
 ## Contact
 - LinkedIn: https://www.linkedin.com/in/shanigarapu-sathvik-kumar-b4970a37b
+## Week 2 
+
+- Responsive mobile layout.
+- Hamburger navigation menu.
+- Dynamic project cards using JavaScript.
+- Project filtering by HTML/CSS and JavaScript.
+- Active navigation link styling.
+- Mobile navigation closes after selecting a link.
