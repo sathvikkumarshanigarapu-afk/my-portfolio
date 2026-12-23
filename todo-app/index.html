@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header class="header">
+            <div>
+                <p class="tag">PERSONAL PRODUCTIVITY</p>
+                <h1>TaskFlow<span>.</span></h1>
+                <p class="subtitle">Plan your day. Achieve your goals.</p>
+            </div>
+            <div class="date" id="today"></div>
+        </header>
+
+        <section class="progress-card">
+            <div class="progress-heading">
+                <div>
+                    <h2>Your Progress</h2>
+                    <p id="progress-text">0 of 0 tasks completed</p>
+                </div>
+                <strong id="progress-percent">0%</strong>
+            </div>
+            <div class="progress-track">
+                <div id="progress-bar"></div>
+            </div>
+        </section>
+
+        <section class="task-panel">
+            <h2>My Tasks</h2>
+
+            <form id="task-form">
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="What do you need to do?"
+                    maxlength="100"
+                    required
+                >
+                <button type="submit" id="add-button">+ Add Task</button>
+            </form>
+
+            <div class="filters">
+                <button class="filter active" data-filter="all">All</button>
+                <button class="filter" data-filter="pending">Pending</button>
+                <button class="filter" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="task-list"></ul>
+
+            <p id="empty-message">No tasks yet. Add your first task!</p>
+        </section>
+
+        <footer>Built with HTML, CSS & JavaScript</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

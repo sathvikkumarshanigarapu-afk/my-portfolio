@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProCalc | Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+        <section class="calculator">
+            <header class="header">
+                <div>
+                    <p class="tag">SMART CALCULATOR</p>
+                    <h1>ProCalc</h1>
+                </div>
+                <div class="status">● ONLINE</div>
+            </header>
+
+            <div class="display-box">
+                <p id="previous">Ready to calculate</p>
+                <input id="display" type="text" value="0" readonly>
+            </div>
+
+            <div class="buttons">
+                <button class="utility" data-action="clear">AC</button>
+                <button class="utility" data-action="delete">DEL</button>
+                <button class="operator" data-value="%">%</button>
+                <button class="operator" data-value="/">÷</button>
+
+                <button data-value="7">7</button>
+                <button data-value="8">8</button>
+                <button data-value="9">9</button>
+                <button class="operator" data-value="*">×</button>
+
+                <button data-value="4">4</button>
+                <button data-value="5">5</button>
+                <button data-value="6">6</button>
+                <button class="operator" data-value="-">−</button>
+
+                <button data-value="1">1</button>
+                <button data-value="2">2</button>
+                <button data-value="3">3</button>
+                <button class="operator" data-value="+">+</button>
+
+                <button class="zero" data-value="0">0</button>
+                <button data-value=".">.</button>
+                <button class="equal" data-action="calculate">=</button>
+            </div>
+        </section>
+
+        <aside class="history">
+            <h2>Calculation History</h2>
+            <p class="history-subtitle">Your recent calculations</p>
+            <ul id="history-list">
+                <li class="empty">No calculations yet</li>
+            </ul>
+            <button id="clear-history">Clear History</button>
+        </aside>
+    </main>
+
+    <footer>Built with HTML, CSS & JavaScript</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

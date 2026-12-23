@@ -1,0 +1,258 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #081426, #142b4b);
+    color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.quiz-container {
+    width: 100%;
+    max-width: 650px;
+    background: #101f35;
+    border: 1px solid #2a3e59;
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.35);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #263750;
+    margin-bottom: 25px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #60a5fa;
+}
+
+.timer {
+    background: #203b5e;
+    color: #93c5fd;
+    padding: 9px 15px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.screen {
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.hero-icon,
+.result-icon {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.tag {
+    color: #60a5fa;
+    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #9caec4;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.quiz-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.quiz-details div {
+    background: #1d304b;
+    padding: 12px;
+    border-radius: 9px;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+.primary-btn,
+.secondary-btn {
+    border: none;
+    border-radius: 10px;
+    padding: 13px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.primary-btn {
+    background: linear-gradient(135deg, #2563eb, #0891b2);
+    color: white;
+}
+
+.primary-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.secondary-btn {
+    background: #263750;
+    color: #cbd5e1;
+}
+
+.secondary-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    color: #93a8c2;
+    font-size: 13px;
+    margin-bottom: 13px;
+}
+
+.progress-track {
+    height: 7px;
+    background: #263750;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 10%;
+    background: linear-gradient(90deg, #2563eb, #06b6d4);
+    transition: width 0.3s;
+}
+
+#question {
+    text-align: left;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.options {
+    display: grid;
+    gap: 12px;
+}
+
+.option {
+    width: 100%;
+    padding: 15px;
+    text-align: left;
+    background: #1b2c44;
+    color: #e2e8f0;
+    border: 1px solid #354963;
+    border-radius: 11px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option:hover {
+    border-color: #60a5fa;
+    background: #243d5c;
+}
+
+.option.selected {
+    border: 2px solid #60a5fa;
+    background: #1d4169;
+    color: white;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    gap: 12px;
+}
+
+.result-circle {
+    width: 155px;
+    height: 155px;
+    border: 7px solid #2563eb;
+    border-radius: 50%;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.result-circle strong {
+    font-size: 30px;
+}
+
+.result-circle span {
+    color: #9caec4;
+    font-size: 11px;
+}
+
+#result-message {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+#percentage {
+    color: #60a5fa;
+    margin-bottom: 25px;
+}
+
+footer {
+    text-align: center;
+    color: #71849e;
+    font-size: 11px;
+    margin-top: 30px;
+}
+
+@media (max-width: 500px) {
+    .quiz-container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    #question {
+        font-size: 18px;
+    }
+
+    .quiz-details {
+        flex-direction: column;
+    }
+}

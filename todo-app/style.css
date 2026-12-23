@@ -1,0 +1,264 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f1f5f9;
+    color: #0f172a;
+    min-height: 100vh;
+    padding: 45px 18px;
+}
+
+.container {
+    max-width: 720px;
+    margin: auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.tag {
+    color: #2563eb;
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+}
+
+h1 span {
+    color: #2563eb;
+}
+
+.subtitle {
+    color: #64748b;
+    margin-top: 7px;
+    font-size: 14px;
+}
+
+.date {
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: right;
+}
+
+.progress-card,
+.task-panel {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+}
+
+.progress-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+h2 {
+    font-size: 18px;
+}
+
+.progress-heading p {
+    color: #64748b;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+#progress-percent {
+    color: #2563eb;
+    font-size: 25px;
+}
+
+.progress-track {
+    width: 100%;
+    height: 9px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #2563eb, #06b6d4);
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+.task-panel h2 {
+    margin-bottom: 20px;
+}
+
+#task-form {
+    display: flex;
+    gap: 10px;
+}
+
+#task-input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+#task-input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #dbeafe;
+}
+
+#add-button {
+    padding: 0 18px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#add-button:hover {
+    background: #1d4ed8;
+}
+
+.filters {
+    display: flex;
+    gap: 9px;
+    margin: 25px 0 18px;
+}
+
+.filter {
+    padding: 9px 15px;
+    border: 1px solid #e2e8f0;
+    background: white;
+    border-radius: 20px;
+    color: #64748b;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.filter.active {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: white;
+}
+
+#task-list {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 12px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.task-item:last-child {
+    border-bottom: none;
+}
+
+.task-item input {
+    width: 17px;
+    height: 17px;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+.task-text {
+    flex: 1;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.task-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.task-actions button {
+    border: none;
+    background: #f1f5f9;
+    color: #475569;
+    padding: 7px 9px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.task-actions .delete {
+    color: #dc2626;
+}
+
+#empty-message {
+    text-align: center;
+    color: #94a3b8;
+    padding: 25px 0;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 25px 12px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .progress-card,
+    .task-panel {
+        padding: 18px;
+    }
+
+    #task-form {
+        flex-direction: column;
+    }
+
+    #add-button {
+        padding: 13px;
+    }
+
+    .task-item {
+        gap: 8px;
+    }
+
+    .task-actions {
+        gap: 4px;
+    }
+}
