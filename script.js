@@ -126,3 +126,103 @@ navLinksList.forEach(function(link) {
     });
 });
 
+// GITHUB API - LOAD REPOSITORIES
+
+async function loadRepos() {
+
+    const repoContainer = document.getElementById("repo-container");
+
+    repoContainer.innerHTML = "<p>Loading repositories...</p>";
+
+    try {
+
+        const response = await fetch(
+            "https://api.github.com/users/sathvikkumarshanigarapu-afk/repos"
+        );
+
+        if (!response.ok) {
+            throw new Error("Unable to fetch repositories");
+        }
+
+        const repos = await response.json();
+
+        // Sort repositories by recently updated
+        repos.sort((a, b) =>
+            new Date(b.updated_at) - new Date(a.updated_at)
+        );
+
+        // Clear loading message
+        repoContainer.innerHTML = "";
+
+        if (repos.length === 0) {
+            repoContainer.innerHTML = "<p>No public repositories found.</p>";
+            return;
+        }
+
+        // Display repository cards
+        repos.forEach(repo => {
+
+            const repoCard = document.createElement("div");
+            repoCard.classList.add("repo-card");
+
+            repoCard.innerHTML = `
+                <h3>${repo.name}</h3>
+
+                <p>
+                    ${repo.description || "No description yet"}
+                </p>
+
+                <div class="repo-info">
+                    <span>💻 ${repo.language || "Not specified"}</span>
+                    <span>⭐ ${repo.stargazers_count}</span>
+                </div>
+
+                <a href="${repo.html_url}" target="_blank" rel="noopener noreferrer">
+                    View Repository →
+                </a>
+            `;
+
+            repoContainer.appendChild(repoCard);
+
+        });
+
+    } catch (error) {
+
+        repoContainer.innerHTML =
+            "<p>Sorry! Unable to load GitHub repositories. Please try again later.</p>";
+
+        console.error("GitHub API Error:", error);
+
+    }
+}
+
+// Call function when page loads
+loadRepos();
+
+// DARK MODE FUNCTIONALITY
+
+const themeToggle = document.getElementById("theme-toggle");
+
+// Apply saved theme when page loads
+const savedTheme = localStorage.getItem("theme");
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark");
+    themeToggle.textContent = "☀️ Light Mode";
+}
+
+// Toggle between dark and light mode
+themeToggle.addEventListener("click", () => {
+
+    document.body.classList.toggle("dark");
+
+    if (document.body.classList.contains("dark")) {
+        localStorage.setItem("theme", "dark");
+        themeToggle.textContent = "☀️ Light Mode";
+    } else {
+        localStorage.setItem("theme", "light");
+        themeToggle.textContent = "🌙 Dark Mode";
+    }
+
+});
+

@@ -400,3 +400,223 @@ nav ul a.active {
     color: #60a5fa;
     font-weight: bold;
 }
+
+/* GITHUB REPOSITORIES SECTION */
+.github-section {
+    padding: 80px 10%;
+    background: var(--light);
+    text-align: center;
+}
+
+.github-section h2 {
+    font-size: 2.2rem;
+    color: var(--dark);
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: var(--text);
+    margin-bottom: 35px;
+}
+
+/* REPOSITORY CONTAINER */
+#repo-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* REPOSITORY CARD */
+.repo-card {
+    background: var(--white);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    border: 1px solid #e2e8f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.repo-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.repo-card h3 {
+    color: var(--primary);
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    overflow-wrap: anywhere;
+}
+
+.repo-card p {
+    color: var(--text);
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.repo-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    color: var(--text);
+    font-size: 0.9rem;
+}
+
+.repo-card a {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--primary);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.repo-card a:hover {
+    text-decoration: underline;
+}
+
+/* DARK MODE VARIABLES */
+
+body.dark {
+    --primary: #60a5fa;
+    --dark: #f8fafc;
+    --light: #0f172a;
+    --text: #cbd5e1;
+    --white: #1e293b;
+
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+/* DARK MODE BUTTON */
+
+.theme-toggle {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.theme-toggle:hover {
+    opacity: 0.85;
+}
+
+/* DARK MODE REPOSITORY CARDS */
+
+body.dark .repo-card {
+    border-color: #334155;
+}
+
+body.dark .github-section {
+    background: var(--light);
+}
+
+/* COMPLETE DARK MODE FIX */
+
+body.dark {
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+/* Navigation */
+body.dark header,
+body.dark nav,
+body.dark .navbar {
+    background: #1e293b !important;
+    color: #f8fafc;
+}
+
+/* Home / Hero section */
+body.dark #home,
+body.dark .hero,
+body.dark .home {
+    background: #0f172a !important;
+    color: #f8fafc !important;
+}
+
+/* Hero headings and paragraphs */
+body.dark .hero h1,
+body.dark .hero h2,
+body.dark .hero p,
+body.dark #home h1,
+body.dark #home p {
+    color: #f8fafc !important;
+}
+
+/* Navigation links */
+body.dark nav a,
+body.dark .navbar a {
+    color: #f8fafc;
+}
+
+/* Other sections */
+body.dark section {
+    color: #f8fafc;
+}
+
+/* Smooth theme transition */
+body,
+header,
+section,
+.repo-card {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* PROJECT CARDS - DARK MODE */
+
+body.dark .project-card {
+    background: #1e293b !important;
+    color: #f8fafc !important;
+    border: 1px solid #334155;
+}
+
+body.dark .project-card h3 {
+    color: #60a5fa !important;
+}
+
+body.dark .project-card p {
+    color: #cbd5e1 !important;
+}
+
+body.dark .project-card a {
+    color: #60a5fa !important;
+}
+
+/* PROJECTS SECTION - DARK MODE */
+
+body.dark #projects,
+body.dark .projects-section {
+    background: #0f172a !important;
+    color: #f8fafc !important;
+}
+
+/* Projects heading */
+body.dark #projects h2,
+body.dark .projects-section h2 {
+    color: #f8fafc !important;
+}
+
+/* Project cards */
+body.dark #projects .project-card,
+body.dark .projects-section .project-card {
+    background: #1e293b !important;
+    color: #f8fafc !important;
+    border: 1px solid #334155;
+}
+
+/* Card titles */
+body.dark #projects .project-card h3,
+body.dark .projects-section .project-card h3 {
+    color: #60a5fa !important;
+}
+
+/* Card descriptions */
+body.dark #projects .project-card p,
+body.dark .projects-section .project-card p {
+    color: #cbd5e1 !important;
+}
