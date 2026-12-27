@@ -1,4 +1,3 @@
-
 /* =================================
    CSS VARIABLES
 ================================= */
@@ -619,4 +618,100 @@ body.dark .projects-section .project-card h3 {
 body.dark #projects .project-card p,
 body.dark .projects-section .project-card p {
     color: #cbd5e1 !important;
+}
+/* Contact form only */
+#contactForm {
+    max-width: 550px;
+    margin: 30px auto 0;
+    padding: 24px;
+    text-align: left;
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+#contactForm label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    font: inherit;
+    color: #0f172a;
+    background: #f8fafc;
+    border: 1px solid #64748b;
+    border-radius: 8px;
+}
+
+#contactForm button {
+    margin-top: 16px;
+    padding: 12px 22px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contactForm .form-error {
+    display: block;
+    color: #b91c1c;
+}
+
+#contactForm [aria-invalid="true"] {
+    border-color: #b91c1c;
+}
+
+#contactForm :focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+
+#contactForm #formStatus {
+    color: #166534;
+    margin: 10px 0 0;
+}
+
+body.dark #contactForm {
+    background: #1e293b;
+    color: #f8fafc;
+    border-color: #475569;
+}
+
+body.dark #contactForm input,
+body.dark #contactForm textarea {
+    background: #0f172a;
+    color: #f8fafc;
+    border-color: #94a3b8;
+}
+
+body.dark #contactForm .form-error {
+    color: #fca5a5;
+}
+
+body.dark #contactForm [aria-invalid="true"] {
+    border-color: #fca5a5;
+}
+
+body.dark #contactForm #formStatus {
+    color: #86efac;
+}
+
+body.dark #contactForm :focus-visible {
+    outline-color: #facc15;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 4px;
 }

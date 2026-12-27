@@ -1,4 +1,3 @@
-
 // Select hamburger button
 const menuToggle = document.querySelector("#menu-toggle");
 
@@ -225,4 +224,47 @@ themeToggle.addEventListener("click", () => {
     }
 
 });
+// CONTACT FORM VALIDATION
+const contactForm = document.getElementById("contactForm");
 
+contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const name = document.getElementById("contactName");
+    const email = document.getElementById("contactEmail");
+    const message = document.getElementById("contactMessage");
+    const status = document.getElementById("formStatus");
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    const fields = [
+        [name, "nameError",
+            name.value.trim() ? "" : "Please enter your name."],
+        [email, "emailError",
+            emailPattern.test(email.value.trim())
+                ? "" : "Please enter a valid email address."],
+        [message, "messageError",
+            message.value.trim().length >= 20
+                ? "" : "Please enter at least 20 characters."]
+    ];
+
+    let firstInvalid = null;
+    status.textContent = "";
+
+    fields.forEach(function ([field, errorId, error]) {
+        document.getElementById(errorId).textContent = error;
+        field.setAttribute("aria-invalid", String(Boolean(error)));
+
+        if (error && !firstInvalid) {
+            firstInvalid = field;
+        }
+    });
+
+    if (firstInvalid) {
+        firstInvalid.focus();
+        return;
+    }
+
+    contactForm.reset();
+    status.textContent = "Success! Your form passed validation (demo only).";
+});

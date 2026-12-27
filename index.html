@@ -1,9 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore my web development portfolio, including responsive websites, JavaScript projects, and my skills as a full-stack developer.">
 
     <title>Sathvikkumar Shanigarapu | Portfolio</title>
 
@@ -137,6 +137,33 @@
             </a>
             </p>
 
+        </section>
+
+        <section id="contact" class="contact-section">
+        <h2>Contact Me</h2>
+        <p>Have a project or opportunity? Send me a message.</p>
+
+        <form id="contactForm" novalidate>
+        <label for="contactName">Full Name</label>
+        <input type="text" id="contactName"
+               autocomplete="name" required
+               aria-describedby="nameError">
+        <small id="nameError" class="form-error"></small>
+
+        <label for="contactEmail">Email Address</label>
+        <input type="email" id="contactEmail"
+               autocomplete="email" required
+               aria-describedby="emailError">
+        <small id="emailError" class="form-error"></small>
+
+        <label for="contactMessage">Message</label>
+        <textarea id="contactMessage" rows="5" required
+                  aria-describedby="messageError"></textarea>
+        <small id="messageError" class="form-error"></small>
+
+        <button type="submit">Send Message</button>
+        <p id="formStatus" role="status" aria-live="polite"></p>
+        </form>
         </section>
 
     </main>
